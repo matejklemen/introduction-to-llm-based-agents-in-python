@@ -1,0 +1,4 @@
+Ticket: ORM query returns None even though record exists in DB.
+
+Answer:
+Check session scope and commit timing. Also verify filters match exact column types and that lazy-loaded relationships are properly configured.

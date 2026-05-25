@@ -1,0 +1,4 @@
+Ticket: Runtime warning: coroutine was never awaited.
+
+Answer:
+An async function is being called without await. Ensure all async calls are awaited or properly scheduled using asyncio.create_task() if fire-and-forget behavior is intended.

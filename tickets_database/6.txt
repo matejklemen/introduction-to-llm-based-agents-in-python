@@ -1,0 +1,4 @@
+Ticket: Flask fails to start with OSError: [Errno 98] Address already in use.
+
+Answer:
+Another process is using the port. Run lsof -i :5000 to identify and terminate the process, or change the Flask port using app.run(port=XXXX).

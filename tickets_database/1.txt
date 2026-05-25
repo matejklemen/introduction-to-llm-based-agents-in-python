@@ -1,0 +1,4 @@
+Ticket: Python service fails with ModuleNotFoundError: No module named 'requests' after deployment.
+
+Answer:
+This usually means the dependency is not installed in the production environment. Ensure requests is included in requirements.txt and that the deployment step runs pip install -r requirements.txt in the correct virtual environment.

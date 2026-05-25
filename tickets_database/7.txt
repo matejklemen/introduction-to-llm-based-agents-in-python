@@ -1,0 +1,4 @@
+Ticket: Python function crashes with RecursionError: maximum recursion depth exceeded.
+
+Answer:
+Likely due to a cycle in the graph/tree or missing base case. Add cycle detection or convert recursion to iterative traversal using a stack.

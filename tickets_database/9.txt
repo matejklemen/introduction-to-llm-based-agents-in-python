@@ -1,0 +1,4 @@
+Ticket: CPU-bound task shows no performance improvement with multiprocessing.
+
+Answer:
+Python multiprocessing overhead may dominate for small tasks. Ensure work chunks are large enough and avoid shared state bottlenecks or excessive inter-process communication.

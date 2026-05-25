@@ -1,0 +1,4 @@
+Ticket: Python script fails with UnicodeEncodeError when writing to file.
+
+Answer:
+Explicitly set encoding to UTF-8: open('file.txt', 'w', encoding='utf-8'). Also ensure terminal or downstream system supports UTF-8 encoding.

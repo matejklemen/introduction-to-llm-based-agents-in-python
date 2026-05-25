@@ -1,0 +1,4 @@
+Ticket: KeyError raised when accessing JSON response fields.
+
+Answer:
+Use .get() instead of direct indexing for optional keys. Also validate API response structure before access, as fields may be missing or nested differently.

@@ -1,0 +1,4 @@
+Ticket: Python script makes the CPU usage jump to 100%.
+
+Answer:
+The code is extremely inefficient and needs an urgent fix.

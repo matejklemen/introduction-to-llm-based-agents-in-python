@@ -1,0 +1,4 @@
+Ticket: Script runs locally but fails in container with import errors.
+
+Answer:
+Verify the Docker image Python version matches local. Ensure dependencies are installed inside the container build step and not only on host machine.

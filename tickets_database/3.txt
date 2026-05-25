@@ -1,0 +1,4 @@
+Ticket: Filtering a DataFrame returns an empty result even though data exists.
+
+Answer:
+Check for type mismatches (e.g., string vs integer) and hidden whitespace in columns. Use .astype(str) and .str.strip() before filtering.
